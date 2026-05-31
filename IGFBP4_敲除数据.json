@@ -1,0 +1,633 @@
+{
+  "gene": "IGFBP4",
+  "mouse_symbol": "Igfbp4",
+  "direction": "KO",
+  "human_ensembl": "ENSG00000141753",
+  "sets": {
+    "impc_mouse_phenotype": {
+      "available": true,
+      "n": 0,
+      "phenotypes": [],
+      "systems": {},
+      "tested_in_impc": true,
+      "note": "真小鼠敲除已纳入 IMPC 但未见显著表型(可能未测完或敲除无显著异常)",
+      "confidence": "measured_mouse"
+    },
+    "lincs_ko_transcriptome": {
+      "available": true,
+      "confidence": "measured_transcriptome",
+      "n_up": 243,
+      "n_down": 244,
+      "up_genes": [
+        "A2M",
+        "ABCC1",
+        "ACADVL",
+        "ACTB",
+        "ADCY9",
+        "ADGRL4",
+        "ADH1B",
+        "ADIRF",
+        "ADRA2A",
+        "AKAP8",
+        "AKR1C1",
+        "AKR1C3",
+        "AKT1",
+        "ALDH1A1",
+        "ALDOB",
+        "AMDHD2",
+        "ANPEP",
+        "AOC3",
+        "ARFGEF2",
+        "ARG2",
+        "ARHGAP6",
+        "ARHGEF7",
+        "ARNT2",
+        "AZGP1",
+        "BACH2",
+        "BCAP31",
+        "BMP4",
+        "C1QB",
+        "CAPN6",
+        "CD320",
+        "CD40",
+        "CD79A",
+        "CD93",
+        "CDC34",
+        "CDH5",
+        "CDIPT",
+        "CEBPB",
+        "CES1",
+        "CFD",
+        "CHRDL1"
+      ],
+      "down_genes": [
+        "AAMDC",
+        "ADAMTS1",
+        "ADGRE1",
+        "AFP",
+        "AKIRIN1",
+        "ALOX5AP",
+        "AMPD3",
+        "AP1S1",
+        "AP1S2",
+        "AQP3",
+        "ARFIP2",
+        "ARG1",
+        "ARPC1B",
+        "ATF3",
+        "ATP6V1D",
+        "ATP6V1F",
+        "ATP8B1",
+        "AUTS2",
+        "BBOX1",
+        "BEX1",
+        "BEX4",
+        "BPHL",
+        "BTG3",
+        "CA12",
+        "CARMIL1",
+        "CASP2",
+        "CCL20",
+        "CD1A",
+        "CD1B",
+        "CD1E",
+        "CD48",
+        "CD58",
+        "CD59",
+        "CD84",
+        "CD9",
+        "CDH6",
+        "CEACAM6",
+        "CHL1",
+        "CLDN8",
+        "CLEC7A"
+      ],
+      "pathways_up": [
+        {
+          "term": "Epithelial Mesenchymal Transition",
+          "adj_p": 4.867039175968995e-05
+        },
+        {
+          "term": "Xenobiotic Metabolism",
+          "adj_p": 0.00014482036023937743
+        },
+        {
+          "term": "UV Response Dn",
+          "adj_p": 0.00016162884107291328
+        },
+        {
+          "term": "Transcriptional misregulation in cancer",
+          "adj_p": 0.0001696729013440045
+        },
+        {
+          "term": "Mineral absorption",
+          "adj_p": 0.000996312904883336
+        },
+        {
+          "term": "Myogenesis",
+          "adj_p": 0.001963772524356639
+        },
+        {
+          "term": "Regulation of lipolysis in adipocytes",
+          "adj_p": 0.0043839148004497725
+        },
+        {
+          "term": "Tyrosine metabolism",
+          "adj_p": 0.0043839148004497725
+        }
+      ],
+      "pathways_down": [
+        {
+          "term": "TNF-alpha Signaling via NF-kB",
+          "adj_p": 2.470373409643637e-12
+        },
+        {
+          "term": "Inflammatory Response",
+          "adj_p": 3.963387409547902e-06
+        },
+        {
+          "term": "Apoptosis",
+          "adj_p": 1.0416707497276307e-05
+        },
+        {
+          "term": "IL-17 signaling pathway",
+          "adj_p": 4.50071507367343e-05
+        },
+        {
+          "term": "Complement",
+          "adj_p": 7.549654705783128e-05
+        },
+        {
+          "term": "Epithelial Mesenchymal Transition",
+          "adj_p": 0.0002734208579657743
+        },
+        {
+          "term": "KRAS Signaling Up",
+          "adj_p": 0.0002734208579657743
+        },
+        {
+          "term": "UV Response Up",
+          "adj_p": 0.0009207126760612202
+        }
+      ],
+      "note": "LINCS 真敲除转录后果:↑243 / ↓244 基因"
+    },
+    "depmap_dependency": {
+      "available": true,
+      "confidence": "measured_dependency",
+      "n_cell": 1183,
+      "n_tissue": 29,
+      "n_dependent": 5,
+      "n_strong_dependent": 0,
+      "mean_gene_effect": -0.048,
+      "min_gene_effect": -0.638,
+      "top_dependent_cells": [
+        {
+          "cell": "RT4",
+          "disease": "Bladder Urothelial Carcinoma",
+          "geneEffect": -0.64
+        },
+        {
+          "cell": "GI-ME-N",
+          "disease": "Neuroblastoma",
+          "geneEffect": -0.61
+        },
+        {
+          "cell": "OCUB-M",
+          "disease": "Invasive Breast Carcinoma",
+          "geneEffect": -0.53
+        },
+        {
+          "cell": "MOLM-14",
+          "disease": "Acute Myeloid Leukemia",
+          "geneEffect": -0.51
+        },
+        {
+          "cell": "CHP-134",
+          "disease": "Neuroblastoma",
+          "geneEffect": -0.5
+        },
+        {
+          "cell": "COG-N-305",
+          "disease": "Neuroblastoma",
+          "geneEffect": -0.49
+        },
+        {
+          "cell": "LCLC-97TM1",
+          "disease": "Non-Small Cell Lung Cancer",
+          "geneEffect": -0.42
+        },
+        {
+          "cell": "NCI-H1694",
+          "disease": "Lung Neuroendocrine Tumor",
+          "geneEffect": -0.41
+        }
+      ],
+      "verdict": "非必需基因:敲除几乎不影响癌细胞系生长(均值 geneEffect=-0.05),更可能是调节/微环境角色",
+      "note": "DepMap 真 CRISPR 筛 1183 细胞系:5 依赖 / 0 强依赖"
+    },
+    "string_network": {
+      "available": true,
+      "confidence": "inferred",
+      "seed": "IGFBP4",
+      "n_nodes": 15,
+      "n_edges": 57,
+      "nodes": [
+        {
+          "gene": "IGFBP4",
+          "degree": 11.1,
+          "is_seed": true
+        },
+        {
+          "gene": "IGF1",
+          "degree": 10.3,
+          "is_seed": false
+        },
+        {
+          "gene": "IGF2",
+          "degree": 9.44,
+          "is_seed": false
+        },
+        {
+          "gene": "INS",
+          "degree": 8.26,
+          "is_seed": false
+        },
+        {
+          "gene": "IGF1R",
+          "degree": 7.46,
+          "is_seed": false
+        },
+        {
+          "gene": "IGFBP1",
+          "degree": 7.39,
+          "is_seed": false
+        },
+        {
+          "gene": "PAPPA",
+          "degree": 6.07,
+          "is_seed": false
+        },
+        {
+          "gene": "IL6",
+          "degree": 6.06,
+          "is_seed": false
+        },
+        {
+          "gene": "IGFBP7",
+          "degree": 5.51,
+          "is_seed": false
+        },
+        {
+          "gene": "IGFALS",
+          "degree": 5.38,
+          "is_seed": false
+        },
+        {
+          "gene": "IL10",
+          "degree": 4.31,
+          "is_seed": false
+        },
+        {
+          "gene": "PAPPA2",
+          "degree": 3.05,
+          "is_seed": false
+        },
+        {
+          "gene": "LRP6",
+          "degree": 1.84,
+          "is_seed": false
+        },
+        {
+          "gene": "FZD8",
+          "degree": 1.83,
+          "is_seed": false
+        },
+        {
+          "gene": "PRG2",
+          "degree": 1.82,
+          "is_seed": false
+        }
+      ],
+      "edges": [
+        {
+          "a": "LRP6",
+          "b": "IGFBP4",
+          "score": 0.847
+        },
+        {
+          "a": "LRP6",
+          "b": "FZD8",
+          "score": 0.994
+        },
+        {
+          "a": "IGFBP4",
+          "b": "IGF1R",
+          "score": 0.604
+        },
+        {
+          "a": "IGFBP4",
+          "b": "IGFBP7",
+          "score": 0.611
+        },
+        {
+          "a": "IGFBP4",
+          "b": "IL10",
+          "score": 0.63
+        },
+        {
+          "a": "IGFBP4",
+          "b": "IL6",
+          "score": 0.642
+        },
+        {
+          "a": "IGFBP4",
+          "b": "INS",
+          "score": 0.664
+        },
+        {
+          "a": "IGFBP4",
+          "b": "IGFALS",
+          "score": 0.676
+        },
+        {
+          "a": "IGFBP4",
+          "b": "PRG2",
+          "score": 0.819
+        },
+        {
+          "a": "IGFBP4",
+          "b": "PAPPA2",
+          "score": 0.827
+        },
+        {
+          "a": "IGFBP4",
+          "b": "FZD8",
+          "score": 0.838
+        },
+        {
+          "a": "IGFBP4",
+          "b": "IGFBP1",
+          "score": 0.972
+        },
+        {
+          "a": "IGFBP4",
+          "b": "PAPPA",
+          "score": 0.976
+        },
+        {
+          "a": "IGFBP4",
+          "b": "IGF2",
+          "score": 0.993
+        },
+        {
+          "a": "IGFBP4",
+          "b": "IGF1",
+          "score": 0.999
+        },
+        {
+          "a": "IGFBP1",
+          "b": "PAPPA",
+          "score": 0.523
+        },
+        {
+          "a": "IGFBP1",
+          "b": "IL6",
+          "score": 0.657
+        },
+        {
+          "a": "IGFBP1",
+          "b": "IGFBP7",
+          "score": 0.658
+        },
+        {
+          "a": "IGFBP1",
+          "b": "IGFALS",
+          "score": 0.698
+        },
+        {
+          "a": "IGFBP1",
+          "b": "IGF1R",
+          "score": 0.886
+        },
+        {
+          "a": "IGFBP1",
+          "b": "INS",
+          "score": 0.994
+        },
+        {
+          "a": "IGFBP1",
+          "b": "IGF2",
+          "score": 0.999
+        },
+        {
+          "a": "IGFBP1",
+          "b": "IGF1",
+          "score": 0.999
+        },
+        {
+          "a": "IGFBP7",
+          "b": "IL6",
+          "score": 0.42
+        },
+        {
+          "a": "IGFBP7",
+          "b": "IGF1R",
+          "score": 0.841
+        },
+        {
+          "a": "IGFBP7",
+          "b": "IGF2",
+          "score": 0.99
+        },
+        {
+          "a": "IGFBP7",
+          "b": "INS",
+          "score": 0.992
+        },
+        {
+          "a": "IGFBP7",
+          "b": "IGF1",
+          "score": 0.995
+        },
+        {
+          "a": "PRG2",
+          "b": "PAPPA",
+          "score": 0.999
+        },
+        {
+          "a": "PAPPA",
+          "b": "IL6",
+          "score": 0.423
+        },
+        {
+          "a": "PAPPA",
+          "b": "INS",
+          "score": 0.455
+        },
+        {
+          "a": "PAPPA",
+          "b": "IGF1R",
+          "score": 0.482
+        },
+        {
+          "a": "PAPPA",
+          "b": "IGFALS",
+          "score": 0.565
+        },
+        {
+          "a": "PAPPA",
+          "b": "IGF2",
+          "score": 0.756
+        },
+        {
+          "a": "PAPPA",
+          "b": "IGF1",
+          "score": 0.89
+        },
+        {
+          "a": "PAPPA2",
+          "b": "IGFALS",
+          "score": 0.654
+        },
+        {
+          "a": "PAPPA2",
+          "b": "IGF2",
+          "score": 0.775
+        },
+        {
+          "a": "PAPPA2",
+          "b": "IGF1",
+          "score": 0.792
+        },
+        {
+          "a": "IGF1",
+          "b": "IL10",
+          "score": 0.716
+        },
+        {
+          "a": "IGF1",
+          "b": "IL6",
+          "score": 0.913
+        },
+        {
+          "a": "IGF1",
+          "b": "IGF2",
+          "score": 0.998
+        },
+        {
+          "a": "IGF1",
+          "b": "IGF1R",
+          "score": 0.999
+        },
+        {
+          "a": "IGF1",
+          "b": "INS",
+          "score": 0.999
+        },
+        {
+          "a": "IGF1",
+          "b": "IGFALS",
+          "score": 0.999
+        },
+        {
+          "a": "INS",
+          "b": "IGFALS",
+          "score": 0.42
+        },
+        {
+          "a": "INS",
+          "b": "IL10",
+          "score": 0.819
+        },
+        {
+          "a": "INS",
+          "b": "IL6",
+          "score": 0.933
+        },
+        {
+          "a": "INS",
+          "b": "IGF2",
+          "score": 0.981
+        },
+        {
+          "a": "INS",
+          "b": "IGF1R",
+          "score": 0.999
+        },
+        {
+          "a": "IL6",
+          "b": "IGF2",
+          "score": 0.507
+        },
+        {
+          "a": "IL6",
+          "b": "IGF1R",
+          "score": 0.571
+        },
+        {
+          "a": "IL6",
+          "b": "IL10",
+          "score": 0.997
+        },
+        {
+          "a": "IGF2",
+          "b": "IL10",
+          "score": 0.559
+        },
+        {
+          "a": "IGF2",
+          "b": "IGFALS",
+          "score": 0.881
+        },
+        {
+          "a": "IGF2",
+          "b": "IGF1R",
+          "score": 0.999
+        },
+        {
+          "a": "IL10",
+          "b": "IGF1R",
+          "score": 0.593
+        },
+        {
+          "a": "IGFALS",
+          "b": "IGF1R",
+          "score": 0.485
+        }
+      ],
+      "note": "STRING 互作邻域:15 节点 / 57 边(无方向,功能关联)"
+    }
+  },
+  "scorecard": [
+    {
+      "set": "LINCS CRISPR-KO 转录后果",
+      "confidence": "measured_transcriptome",
+      "score": 4,
+      "evidence": "真敲除转录组实测",
+      "summary": "LINCS 真敲除转录后果:↑243 / ↓244 基因"
+    },
+    {
+      "set": "DepMap 细胞依赖性",
+      "confidence": "measured_dependency",
+      "score": 4,
+      "evidence": "真 CRISPR 筛实测",
+      "summary": "非必需基因:敲除几乎不影响癌细胞系生长(均值 geneEffect=-0.05),更可能是调节/微环境角色"
+    },
+    {
+      "set": "IMPC 真小鼠敲除表型",
+      "confidence": "measured_mouse",
+      "score": 2,
+      "evidence": "已纳入但无显著表型",
+      "summary": "真小鼠敲除已纳入 IMPC 但未见显著表型(可能未测完或敲除无显著异常)"
+    },
+    {
+      "set": "STRING 互作机制网络",
+      "confidence": "inferred",
+      "score": 2,
+      "evidence": "功能互作(无方向)",
+      "summary": "STRING 互作邻域:15 节点 / 57 边(无方向,功能关联)"
+    }
+  ],
+  "disclaimer": "perturb 为已测数据检索 + 富集,非预测未测表型;KO 数据丰富,OE 仅少数基因有真实实验(无则诚实标注并把 KO 降级为反向参考);IMPC 无记录≠无功能。关键结论须湿实验。"
+}
